@@ -1,0 +1,5 @@
+zone,model,beta,se,ci_low,ci_high,p,n_days,pre_mean_gap,post_mean_gap,r2
+RS,"DiD, no covariates",-15.21,2.67,-20.44,-9.97,0.0,1065,0.74,-14.46,0.18
+RS,"DiD + load, wind, hydro",-16.14,2.56,-21.15,-11.13,0.0,1065,0.74,-14.46,0.21
+ME,"DiD, no covariates",-18.15,3.29,-24.6,-11.71,0.0,1065,1.77,-16.38,0.18
+ME,"DiD + load, wind, hydro",-17.85,2.19,-22.14,-13.57,0.0,1064,1.77,-16.41,0.38

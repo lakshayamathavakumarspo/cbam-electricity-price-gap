@@ -1,0 +1,17 @@
+step,rows,note
+prices: hourly rows read,649587,
+prices: restricted to the 9 study zones,586513,
+prices: duplicate zone-hours removed,586513,0 duplicates found
+prices: aggregated to zone-day,24438,
+prices: restricted to 2023-04-27 .. 2026-11-30,11822,
+prices: days with < 23 hours dropped,11822,none expected
+"controls: hourly series parsed (all zones, types)",3248115,72 XML files
+controls: zone-day (mean MW),12870,
+zone-day: price merged with controls (left join),11822,
+flows: hourly rows read,4327026,
+flows: duplicate border-hours removed,4327026,
+"flows: restricted to exports from RS, BA, ME",2164457,
+flows: Kosovo borders dropped (RS>XK scheduled is 0 in every hour: not a usable series),1959655,
+flows: aggregated to border-day,81653,
+flows: restricted to 2024-01-01 .. 2026-11-30,29818,
+flows: days with < 20 hours dropped,29818,
