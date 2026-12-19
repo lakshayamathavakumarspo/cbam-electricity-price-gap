@@ -3,8 +3,9 @@ Advanced Python final project (Sciences Po, individual). Evidence from Serbia an
 
 **GitHub repository:** https://github.com/lakshayamathavakumarspo/cbam-electricity-price-gap
 
-## Research question
-From 1 January 2026 the EU's Carbon Border Adjustment Mechanism (CBAM, Regulation (EU) 2023/956) charges electricity imports for embedded emissions. For Serbia, Bosnia and Herzegovina and Montenegro, the default emission factors of Implementing Regulation (EU) 2025/2621 imply EUR 76 to 89 per MWh at the 2026 reference price.
+#### Research question
+
+**From 1 January 2026 the EU's Carbon Border Adjustment Mechanism (CBAM, Regulation (EU) 2023/956) charges electricity imports for embedded emissions. For Serbia, Bosnia and Herzegovina and Montenegro, the default emission factors of Implementing Regulation (EU) 2025/2621 imply EUR 76 to 89 per MWh at the 2026 reference price.**
 - 
 **Q1.** After 1 January 2026, did day-ahead prices in Serbia and Montenegro fall relative to EU zones, compared with EU-only zone pairs?
 - 
