@@ -2,7 +2,7 @@
 
 Advanced Python final project (Sciences Po, individual). Evidence from Serbia and Montenegro in 2026, with Bosnia and Herzegovina in the export analysis.
 
-https://github.com/lakshayamathavakumarspo/cbam-electricity-price-gap/blob/main/MATHAVAKUMARLakshaya_PythonFinal/README.txt
+https://github.com/lakshayamathavakumarspo/cbam-electricity-price-gap
 
 ## Research question
 
